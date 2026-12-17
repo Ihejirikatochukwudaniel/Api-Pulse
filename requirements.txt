@@ -11,4 +11,5 @@ aiosqlite==0.22.0
 pytest==7.4.4
 pytest-asyncio==0.23.3
 httpx
+
 pydantic[email]
